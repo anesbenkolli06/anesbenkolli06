@@ -1,7 +1,7 @@
 # Hi, I'm Anes 👋
 
 ## 🎯 About Me
-- 🎓 Computer Science Student — Year 2
+- 🎓 Computer Science Student — Year 3
 - 💻 Frontend Developer in progress
 - 🚀 Building projects every day
 - 🌍 Based in Algeria
